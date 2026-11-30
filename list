@@ -4,7 +4,7 @@ http://tinyurl.com/bddd7kj8
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
 #EXTINF:-1 group-title="Федеральные",Первый канал
-http://river-3-3123.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/1knDUasqNAs2AUc9f7lFZg/1796463060/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
+http://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://176.118.130.21/tv-4f9598ab5f91dca4/video.m3u8
 #EXTINF:-1 group-title="Федеральные",Первый канал
@@ -225,7 +225,9 @@ https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/play
 #EXTINF:-1 group-title="Досуг",Открытый мир
 http://212.233.98.62/0mir/index.m3u8
 #EXTINF:-1 group-title="Досуг",Ностальгия
-http://176.118.197.101/Nostalgiya/mono.m3u8
+http://s7.merlive.am/Nostalgia/index.m3u8
+#EXTINF:-1 group-title="Досуг",Ностальгия
+http://fs.uplink.kz/nostalgia/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="Регионы",Аист ТВ
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Новости",Неизвестная Россия
@@ -284,9 +286,9 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Мужские",Авто плюс
 http://stream8.cinerama.uz/1036/mono.m3u8
 #EXTINF:-1 group-title="Мужские",Авто плюс
-http://87.246.54.108/AvtoPlus/index.m3u8
-#EXTINF:-1 group-title="Мужские",Авто плюс
 http://45.133.106.36/Avtoplus/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Мужские",Авто плюс
+#http://87.246.54.108/AvtoPlus/index.m3u8
 #EXTINF:-1 group-title="Мужские",Драйв
 http://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Мужские",Драйв
@@ -401,6 +403,8 @@ http://67.218.111.36/BogBlagTV/tracks-v1a1/mono.m3u8
 http://lifetv.bitflip.ee/live/stream2.m3u8
 #EXTINF:-1 group-title="Познавательные",Неизвестная планета
 http://stitch.teletarget.ru/peerstv/terra/index.m3u8
+#EXTINF:-1 group-title="Познавательные",Министерство Идей
+http://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Глазами туриста
 http://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",Discovery Channel
@@ -468,9 +472,9 @@ http://stream8.cinerama.uz/1230/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Мужские",Дикая Охота
 http://stream8.cinerama.uz/1412/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Мужские",Дикая Охота
-http://45.133.106.36/dikayaoxota/tracks-v1a1/mono.m3u8
+#http://45.133.106.36/dikayaoxota/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Мужские",Дикая Рыбалка
-http://45.133.106.36/dikayaribalka/tracks-v1a1/mono.m3u8
+#http://45.133.106.36/dikayaribalka/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Мужские",Диалоги о рыбалке
 #
 #EXTINF:-1 group-title="Мужские",Prosto Fishing
@@ -648,7 +652,7 @@ http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинопоказ
 http://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Любимое кино
-http://176.118.197.101/LubimoeKino/mono.m3u8
+http://s7.merlive.am/lubimoekino/index.m3u8
 #EXTINF:-1 group-title="Кино",Мужское кино HD
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Мужское кино HD
@@ -656,7 +660,7 @@ http://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Родное кино
 http://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Родное кино
-http://176.118.197.101/RodnoeKino/index.m3u8
+http://flussonic.mkpnet.ru/tv-a25657d7773c0f12/video.m3u8
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 http://139.28.255.188:8080/bestseller/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский иллюзион
@@ -687,11 +691,11 @@ http://139.28.255.188:8080/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Настоящее страшное ТВ
-http://176.118.197.101/HCT/mono.m3u8
+http://85.117.61.97:8000/play/a019/index.m3u8
 #EXTINF:-1 group-title="Кино",Настоящее страшное ТВ
 http://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 group-title="Кино",Видеокассета
-#http://lbgo.bozztv.com/ssh101/ssh101/livebest90e/chunks.m3u8
+#EXTINF:-1 group-title="Кино",Настоящее страшное ТВ
+http://178.134.1.158:8081/nst/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм
@@ -813,7 +817,9 @@ http://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 group-title="Спорт",CANAL MOTOR
 http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1 group-title="Детям",СТС Kids
-http://stream8.cinerama.uz/1437/index.m3u8
+http://fs.uplink.kz/sts_kids/mono.m3u8?token=onlinetv2
+#EXTINF:-1 group-title="Детям",СТС Kids
+http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTINF:-1 group-title="Детям",Смайлик ТВ
 http://river-3-360.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/bPWyi2THYoEMVIcQdMC0qw/1796463394/2f052691c75d72b3ed7f3c33ea956a41/720p_stream.m3u8
 #EXTINF:-1 group-title="Детям",Смайлик ТВ
