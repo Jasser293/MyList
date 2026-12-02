@@ -81,7 +81,7 @@ http://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://139.28.255.188:8080/5tv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
-http://river-3-342.rtbcdn.ru/stream/genetta-317.m9.rutube.ru/hx6UItYwPR0UMNCLHDePiA/1796462981/ac99df0130b4620480528efc6aa22ad6/720p_stream.m3u8
+http://river-3-342.rtbcdn.ru/stream/genetta-314.m9.rutube.ru/HDI2cMUCY_jTIeC8NDn45w/1796807864/ac99df0130b4620480528efc6aa22ad6/720p_stream.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://api.dommir.top/ch/5_Kanal_RU/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
@@ -260,7 +260,7 @@ http://45.11.139.43:8555/orujie/index.m3u8
 #EXTINF:-1 group-title="Мужские",Оружие
 http://194.158.222.36:6093
 #EXTINF:-1 group-title="Мужские",Ратник
-http://river-1.rutube.ru/stream/genetta-321.m9.rutube.ru/pFb8igisYDf2n3b4L3mYdw/1796463076/13b0320238d7938a2deffb4065068986/1080p_stream.m3u8
+http://river-1.rutube.ru/stream/genetta-321.m9.rutube.ru/iSRwBDNZcZXKIWJaGeDC9Q/1796807896/13b0320238d7938a2deffb4065068986/1080p_stream.m3u8
 #EXTINF:-1 group-title="Мужские",Победа
 http://api.dommir.top/ch/POBEDA_HD/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",Телекафе
@@ -288,7 +288,7 @@ https://streaming.televizor-24-tochka.ru/live/554.m3u8
 #EXTINF:-1 group-title="Новости",Соловьёв LIVE
 http://stream.smotrim.ru/hls/solovievlive/playlist_4.m3u8
 #EXTINF:-1 group-title="Новости",Соловьёв LIVE
-http://river-3-369.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/_G1sScbxiBTFk_JkmGapzw/1796463142/c9b87c0b00cfff9b37f95b9c8e4eed42/1080p_stream.m3u8
+http://river-1.rutube.ru/stream/genetta-321.m9.rutube.ru/iSRwBDNZcZXKIWJaGeDC9Q/1796807896/13b0320238d7938a2deffb4065068986/1080p_stream.m3u8
 #EXTINF:-1 group-title="Новости",Царьград ТВ
 http://tinyurl.com/525xuju7
 #EXTINF:-1 group-title="Новости",Крик ТВ
@@ -302,9 +302,9 @@ http://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 #EXTINF:-1 group-title="Досуг",Загородная жизнь
 http://185.57.68.33/40/mpegts
 #EXTINF:-1 group-title="Досуг",Загородный 
-http://river-3-355.rtbcdn.ru/stream/genetta-417.ntv.rutube.ru/g8-UylsuHjrxmlFkjfkMwg/1796463159/406973c72e9d0449feef05ef7811ad01/1080p_stream.m3u8
+http://river-3-355.rtbcdn.ru/stream/genetta-417.ntv.rutube.ru/DHwgwmhAkHDUwo07ZNFBQQ/1796808108/406973c72e9d0449feef05ef7811ad01/1080p_stream.m3u8
 #EXTINF:-1 group-title="Досуг",Rutube
-http://river-3-355.rtbcdn.ru/stream/genetta-418.ntv.rutube.ru/DMGeyB77thSjxuMSgnZplQ/1796463203/9ae8e8a6dc58bdad66190475f9872ecd/1080p_stream.m3u8
+http://river-3-355.rtbcdn.ru/stream/genetta-418.ntv.rutube.ru/cQ6nQXjbCgwI2H313ar8Ig/1796808133/9ae8e8a6dc58bdad66190475f9872ecd/1080p_stream.m3u8
 #EXTINF:-1 group-title="Досуг",Rutube
 http://tinyurl.com/2d84c2e3
 #EXTINF:-1 group-title="Досуг",Доктор
@@ -324,7 +324,7 @@ http://stream3.cinerama.uz/1236/index.m3u8
 #EXTINF:-1 group-title="Досуг",Кухня
 http://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Досуг",Жар птица
-http://river-3-311.rtbcdn.ru/stream/genetta-317.m9.rutube.ru/3RoEYLyCLTQQ6Og73b8ExQ/1796463224/c93be53cba8a4ba6ac311b395a00f4d5/1080p_stream.m3u8
+http://river-3-311.rtbcdn.ru/stream/genetta-317.m9.rutube.ru/A-ZMP9oGAptp4OptteuQVQ/1796808149/c93be53cba8a4ba6ac311b395a00f4d5/1080p_stream.m3u8
 #EXTINF:-1 group-title="Религия",Спас
 http://139.28.255.188:8080/spas/index.m3u8
 #EXTINF:-1 group-title="Религия",Спас
@@ -356,19 +356,19 @@ http://tinyurl.com/3eaza32a
 #EXTINF:-1 group-title="Познавательные",National Geographic
 http://tinyurl.com/ykksxsbw
 #EXTINF:-1 group-title="Познавательные",ТВ Экстра
-https://stitch.teletarget.ru/peerstv/tvextra/index.m3u8
+http://stitch.teletarget.ru/peerstv/tvextra/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Полёт ТВ
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Неизвестная планета
-https://stitch.teletarget.ru/peerstv/terra/index.m3u8
+http://stitch.teletarget.ru/peerstv/terra/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Живой
-https://stitch.teletarget.ru/peerstv/mdprod/index.m3u8
+http://stitch.teletarget.ru/peerstv/mdprod/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Аква ТВ
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Perpetuum Mobile
-https://stitch.teletarget.ru/peerstv/perpetuummobile/index.m3u8
+http://stitch.teletarget.ru/peerstv/perpetuummobile/index.m3u8
 #EXTINF:-1 group-title="Познавательные",HD Media
-https://stitch.teletarget.ru/peerstv/hdmedia/index.m3u8
+http://stitch.teletarget.ru/peerstv/hdmedia/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Univer TV
 http://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Univer TV
@@ -410,7 +410,7 @@ http://85.117.61.84/oxotaribalka/index.m3u8
 #EXTINF:-1 group-title="Мужские",Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Мужские",Охотник и рыболов Int
-http://river-1.rutube.ru/stream/genetta-401.ntv.rutube.ru/S4zDMaGHZPlFlIbS1eAaSw/1796463254/1da5d92af8c55b16241f1eb12a27f00c/1080p_stream.m3u8
+http://river-3-317.rtbcdn.ru/stream/genetta-401.ntv.rutube.ru/X-DzXHOjN34HMm8LEalYpw/1796808180/1da5d92af8c55b16241f1eb12a27f00c/1080p_stream.m3u8
 #EXTINF:-1 group-title="Мужские",Дикий
 http://139.28.255.252:8080/Dikij/index.m3u8
 #EXTINF:-1 group-title="Мужские",Prosto Fishing
@@ -619,7 +619,7 @@ https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Кино",Кино и жизнь
 http://tinyurl.com/yjx76zcb
 #EXTINF:-1 group-title="Кино",Кино и жизнь
-http://river-3-3112.rtbcdn.ru/stream/genetta-419.ntv.rutube.ru/7KsakFbIz3gn9LDh7p6LwQ/1796463341/09e51eefa939595a4ac67182c6fb3e4e/1080p_stream.m3u8
+http://river-3-316.rtbcdn.ru/stream/genetta-419.ntv.rutube.ru/9j0Xw-ZgvBskSCeh3uQoPA/1796808230/09e51eefa939595a4ac67182c6fb3e4e/1080p_stream.m3u8
 #EXTINF:-1 group-title="Кино",Киножелезо
 http://tinyurl.com/mryyamet
 #EXTINF:-1 group-title="Кино",TV1000
@@ -707,7 +707,7 @@ http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1 group-title="Детям",СТС Kids
 http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTINF:-1 group-title="Детям",Смайлик ТВ
-http://river-3-360.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/bPWyi2THYoEMVIcQdMC0qw/1796463394/2f052691c75d72b3ed7f3c33ea956a41/720p_stream.m3u8
+http://river-3-360.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/trVnGLHax2jEXlvskTxHRA/1796808270/2f052691c75d72b3ed7f3c33ea956a41/720p_stream.m3u8
 #EXTINF:-1 group-title="Детям",Смайлик ТВ
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 group-title="Детям",Солнце
