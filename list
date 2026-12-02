@@ -37,7 +37,7 @@ http://api.dommir.top/ch/NTV_Pravo_RU/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Donate BTC
 http://cdn.ntv.ru/th_pravo/mono.m3u8
 #EXTINF:-1 group-title="Досуг",Зал суда
-#
+http://37.110.246.247:24503/play/a045/index.m3u8
 #EXTINF:-1 group-title="Досуг",НТВ СТИЛЬ
 #EXTVLCOPT:http-user-agent=Donate BTC
 http://cdn2.ntv.ru/th_style/index.m3u8
@@ -125,6 +125,8 @@ http://api.dommir.top/ch/Anekdot_TV/playlist.m3u8
 http://tvoetv.space:8080/tvoetv/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ
 https://tvoetv.space/tvoetv/mpegts
+#EXTINF:-1 group-title="Развлекательные",Gagsnetwork
+http://37.110.246.247:24503/play/Gagsnetwork/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ Юмор
@@ -139,6 +141,8 @@ http://tshift-1.telecoma.tv/sts/index.m3u8
 http://api.dommir.top/ch/STS_Love_RU/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС love
 http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1 group-title="Развлекательные",СТС love
+http://212.76.4.29/play/a010/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
 http://139.28.255.188:8080/tv3ru/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
@@ -197,6 +201,8 @@ http://dmi3y-tv.online/hls/smotrim/region/CH_SANKTPETERBURGHD_SPB.m3u8
 http://dmi3y-tv.online/hls/smotrim/region/CH_LENTV24HD_SPB.m3u8
 #EXTINF:-1 group-title="Новости",Tv Brics
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Новости",Эхо ТВ
+http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Беларусь",СТВ
 http://194.158.222.36:6103
 #EXTINF:-1 group-title="Беларусь",СТВ
@@ -219,7 +225,7 @@ https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/play
 #EXTINF:-1 group-title="Досуг",Открытый мир
 http://212.233.98.62/0mir/index.m3u8
 #EXTINF:-1 group-title="Досуг",Ностальгия
-#
+http://212.76.4.29/play/a032/index.m3u8
 #EXTINF:-1 group-title="Регионы",Аист ТВ
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Новости",Неизвестная Россия
@@ -319,10 +325,14 @@ http://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
 http://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
 #EXTINF:-1 group-title="Досуг",Foodman club
 http://stitch.teletarget.ru/vintera/joycook/index.m3u8
+#EXTINF:-1 group-title="Досуг",Food network
+http://37.110.246.247:24503/play/a038/index.m3u8
 #EXTINF:-1 group-title="Досуг",Кухня
 http://stream3.cinerama.uz/1236/index.m3u8
 #EXTINF:-1 group-title="Досуг",Кухня
 http://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Досуг",Лапки Live
+http://37.110.246.247:24503/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Досуг",Жар птица
 http://river-3-311.rtbcdn.ru/stream/genetta-317.m9.rutube.ru/A-ZMP9oGAptp4OptteuQVQ/1796808149/c93be53cba8a4ba6ac311b395a00f4d5/1080p_stream.m3u8
 #EXTINF:-1 group-title="Религия",Спас
@@ -353,6 +363,8 @@ http://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 http://tinyurl.com/4w888r28
 #EXTINF:-1 group-title="Развлекательные",TLC HD
 http://tinyurl.com/3eaza32a
+#EXTINF:-1 group-title="Развлекательные",TLC HD
+http://37.110.246.247:24503/play/a02y/index.m3u8
 #EXTINF:-1 group-title="Познавательные",National Geographic
 http://tinyurl.com/ykksxsbw
 #EXTINF:-1 group-title="Познавательные",ТВ Экстра
@@ -361,6 +373,8 @@ http://stitch.teletarget.ru/peerstv/tvextra/index.m3u8
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Неизвестная планета
 http://stitch.teletarget.ru/peerstv/terra/index.m3u8
+#EXTINF:-1 group-title="Познавательные",Кто есть кто
+http://37.110.246.247:24503/play/a048/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Живой
 http://stitch.teletarget.ru/peerstv/mdprod/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Аква ТВ
@@ -523,6 +537,8 @@ http://139.28.255.252:8080/kinohit/index.m3u8
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 group-title="Кино",Кино ТВ
+http://94.230.250.140/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="Кино",Киномикс
@@ -748,3 +764,5 @@ https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
 https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
 #EXTINF:-1 group-title="Детям",Супер Герои
 https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
+#EXTINF:-1 group-title="Детям",В гостях у сказки
+http://212.76.4.29/play/a033/index.m3u8
