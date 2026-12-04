@@ -536,9 +536,13 @@ http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 http://139.28.255.252:8080/kinohit/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
+http://5.153.182.44:8000/play/a01k/index.m3u8
+#EXTINF:-1 group-title="Кино",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 group-title="Кино",Кино ТВ
+http://5.153.182.44:8000/play/a012/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://94.230.250.140/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
@@ -704,8 +708,12 @@ http://185.46.16.239:8000/Match_Igra
 #
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 1
 http://31.148.5.241/Match_Football_1_HD/index.m3u8
+#EXTINF:-1 group-title="Спорт",Матч! Футбол 1
+http://5.153.182.44:8000/play/a01t/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 2
 http://31.148.5.241/Match_Football_2_HD/index.m3u8
+#EXTINF:-1 group-title="Спорт",Матч! Футбол 3
+http://5.153.182.44:8000/play/a01u/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 3
 http://185.57.68.33/110/mpegts
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 3
