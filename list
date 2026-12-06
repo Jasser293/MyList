@@ -1,5 +1,7 @@
 #EXTM3U url-tvg="http://epg.vipl.one/lite.xml.gz"
 #EXTINF:-1 group-title="Федеральные",Первый канал
+http://5.153.182.44:8000/play/a00w/index.m3u8
+#EXTINF:-1 group-title="Федеральные",Первый канал
 http://tinyurl.com/bddd7kj8
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
@@ -67,11 +69,15 @@ http://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
 http://139.28.255.188:8080/rentv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
+http://5.153.182.44:8000/play/a00m/index.m3u8
+#EXTINF:-1 group-title="Федеральные",Рен ТВ
 http://api.dommir.top/ch/Ren_TV_HD_RU_hi/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
 http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://139.28.255.188:8080/tvcentr/index.m3u8
+#EXTINF:-1 group-title="Федеральные",ТВ Центр
+http://5.153.182.44:8000/play/a00l/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://api.dommir.top/ch/tvc/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
@@ -108,6 +114,8 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
 http://139.28.255.188:8080/tht/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
+http://5.153.182.44:8000/play/a00x/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",ТНТ
 http://tinyurl.com/em5xy689
 #EXTINF:-1 group-title="Развлекательные",ТНТ4
 http://139.28.255.188:8080/tnt4/index.m3u8
@@ -134,6 +142,8 @@ https://tvoetv.space/tvoetv_humor/mpegts
 #EXTINF:-1 group-title="Развлекательные",СТС
 http://185.91.177.13/sts/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
+http://5.153.182.44:8000/play/a00y/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",СТС
 http://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС (+1)
 http://tshift-1.telecoma.tv/sts/index.m3u8
@@ -145,6 +155,8 @@ http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 http://212.76.4.29/play/a010/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
 http://139.28.255.188:8080/tv3ru/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",ТВ3
+http://5.153.182.44:8000/play/a00q/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
 http://tinyurl.com/5n726tjr
 #EXTINF:-1 group-title="Развлекательные",Домашний
@@ -583,8 +595,12 @@ http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 http://flussonic.mkpnet.ru/tv-a25657d7773c0f12/video.m3u8
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 http://139.28.255.188:8080/bestseller/index.m3u8
+#EXTINF:-1 group-title="Кино",Русский бестселлер
+http://5.153.182.44:8000/play/a00z/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский иллюзион
 http://185.46.16.239:8000/Russkiy_Illyuzion
+#EXTINF:-1 group-title="Кино",Русский детектив
+http://5.153.182.44:8000/play/a010/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский детектив
 http://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 #EXTINF:-1 group-title="Кино",Следствие вели...
@@ -612,6 +628,8 @@ http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 http://45.11.139.43:8555/vremya/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
 http://139.28.255.188:8080/rusroman/index.m3u8
+#EXTINF:-1 group-title="Кино",Русский роман
+http://5.153.182.44:8000/play/a011/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
