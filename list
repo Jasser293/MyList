@@ -361,8 +361,12 @@ http://tinyurl.com/4w888r28
 http://tinyurl.com/3eaza32a
 #EXTINF:-1 group-title="Развлекательные",TLC HD
 http://37.110.246.247:24503/play/a02y/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",TLC HD
+http://195.250.89.111:490/play/a02w/index.m3u8
 #EXTINF:-1 group-title="Познавательные",National Geographic
 http://tinyurl.com/ykksxsbw
+#EXTINF:-1 group-title="Познавательные",Animal Planet
+http://195.250.89.111:490/play/a03a/index.m3u8
 #EXTINF:-1 group-title="Познавательные",ТВ Экстра
 http://stitch.teletarget.ru/peerstv/tvextra/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Полёт ТВ
@@ -395,8 +399,12 @@ http://178.124.153.123:44400/rtg
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",История
 http://185.46.16.239:8000/Istoriya
+#EXTINF:-1 group-title="Познавательные",История
+http://195.250.89.111:490/play/a036/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Поехали!
 http://api.dommir.top/ch/poehali/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные",Поехали!
+http://195.250.89.111:490/play/a03u/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Zooпарк
 http://85.117.61.84/zoo/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Наука
@@ -417,10 +425,16 @@ http://139.28.255.188:8080/ohotaribalka/index.m3u8
 http://85.117.61.84/oxotaribalka/index.m3u8
 #EXTINF:-1 group-title="Мужские",Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 group-title="Мужские",Охотник и рыболов
+http://195.250.89.111:490/play/a02t/index.m3u8
 #EXTINF:-1 group-title="Мужские",Охотник и рыболов Int
 http://river-3-317.rtbcdn.ru/stream/genetta-401.ntv.rutube.ru/3Rw2QJI9XKmU1zVJfXDYzw/1796987143/1da5d92af8c55b16241f1eb12a27f00c/720p_stream.m3u8
 #EXTINF:-1 group-title="Мужские",Дикий
 http://139.28.255.252:8080/Dikij/index.m3u8
+#EXTINF:-1 group-title="Мужские",Дикая охота
+http://195.250.89.111:490/play/a03a/index.m3u8
+#EXTINF:-1 group-title="Мужские",Дикая рыбалка
+http://195.250.89.111:490/play/a033/index.m3u8
 #EXTINF:-1 group-title="Мужские",Prosto Fishing
 http://31.43.48.248:7000/ch344/video.m3u8
 #EXTINF:-1 group-title="Мужские",555 Hunt Fishing TV
@@ -527,6 +541,8 @@ http://85.117.37.43/red/index.m3u8
 http://139.28.255.252:8080/kinohit/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 http://5.153.182.44:8000/play/a01k/index.m3u8
+#EXTINF:-1 group-title="Кино",Кинохит
+http://212.76.4.29/play/a012/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
@@ -654,6 +670,10 @@ http://5.9.44.106/content/38617/index.m3u8
 http://109.248.236.51/dorama/video.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 1 HD
 http://139.28.255.188:8080/Eurosport/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Спорт",Eurosport 1 HD
+http://195.250.89.111:490/play/a02x/index.m3u8
+#EXTINF:-1 group-title="Спорт",Eurosport 2 HD
+http://195.250.89.111:490/play/a02y/index.m3u8
 #EXTINF:-1 group-title="Спорт",Eurosport 2 HD
 http://46.244.99.71:8181/stream/74/index.m3u8
 #EXTINF:-1 group-title="Спорт",Setanta 3
