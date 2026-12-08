@@ -4,13 +4,11 @@ http://5.153.182.44:8000/play/a00w/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://tinyurl.com/bddd7kj8
 #EXTINF:-1 group-title="Федеральные",Первый канал
-http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
-#EXTINF:-1 group-title="Федеральные",Первый канал
 http://edge04.1internet.tv/dash-live3/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://176.118.130.21/tv-4f9598ab5f91dca4/video.m3u8
 #EXTINF:-1 group-title="Федеральные",Первый канал
-#http://api.dommir.top/ch/NTV_PERWI_HD_hi/playlist.m3u8
+http://api.dommir.top/ch/NTV_PERWI_HD_hi/playlist.m3u8
 #EXTINF:-1 group-title="Новости",ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",НТВ
@@ -90,8 +88,6 @@ http://139.28.255.188:8080/5tv/index.m3u8
 http://5.153.182.44:8000/play/a00g/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://api.dommir.top/ch/5_Kanal_RU/playlist.m3u8
-#EXTINF:-1 group-title="Федеральные",Пятый канал
-http://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8
 #EXTINF:-1 group-title="Федеральные",5 Канал International
 http://178.124.153.123:44400/5kanal
 #EXTINF:-1 group-title="Федеральные",5 Канал International
@@ -106,7 +102,7 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1 group-title="Федеральные",ОТР
 http://185.46.16.239:8000/OTR
 #EXTINF:-1 group-title="Федеральные",ОТР
-http://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
+http://95.47.155.244:8001/play/a009
 #EXTINF:-1 group-title="Новости",Мир 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 group-title="Новости",МИР
@@ -144,13 +140,11 @@ http://185.91.177.13/sts/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
 http://5.153.182.44:8000/play/a00y/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
-http://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
+http://185.46.16.239:8000/STS
 #EXTINF:-1 group-title="Развлекательные",СТС (+1)
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС love
 http://api.dommir.top/ch/STS_Love_RU/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",СТС love
-http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС love
 http://212.76.4.29/play/a010/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
@@ -164,8 +158,6 @@ http://api.dommir.top/ch/Domashniy_RU_hi/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://5.153.182.44:8000/play/a00p/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
-http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
-#EXTINF:-1 group-title="Развлекательные",Домашний
 http://185.46.16.239:8000/Domashniy
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://31.148.5.241/kanal_14/index.m3u8
@@ -177,8 +169,6 @@ http://api.dommir.top/ch/Pyatniza_HD/playlist.m3u8
 http://tinyurl.com/yc5mcpfb
 #EXTINF:-1 group-title="Развлекательные",Суббота!
 http://217.114.191.150/Subbota/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",Суббота!
-http://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Че
 http://api.dommir.top/ch/CHE/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",Че
@@ -297,10 +287,6 @@ http://185.46.16.239:8000/Drayv
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Мужские",Мужской
 http://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-#EXTINF:-1 group-title="Мужские",Мужской
-http://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
-#EXTINF:-1 group-title="Новости",RT Doc
-http://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 #EXTINF:-1 group-title="Новости",RT Doc
 http://rt-doc.rttv.com/dvr/rtdru/rtdru720.m3u8
 #EXTINF:-1 group-title="Новости",RT Doc
@@ -318,7 +304,7 @@ http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 group-title="Досуг",Усадьба
 http://139.28.255.188:8080/usadba/index.m3u8
 #EXTINF:-1 group-title="Досуг",Бобёр
-http://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+http://176.113.48.221:8986/39
 #EXTINF:-1 group-title="Досуг",Загородная жизнь
 http://185.57.68.33/40/mpegts
 #EXTINF:-1 group-title="Досуг",Загородный 
@@ -332,17 +318,17 @@ http://45.11.139.43:8555/doctor/index.m3u8
 #EXTINF:-1 group-title="Досуг",Доктор
 http://185.46.16.239:8000/Doktor
 #EXTINF:-1 group-title="Досуг",Здоровое ТВ
-http://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#
 #EXTINF:-1 group-title="Досуг",Живи Активно
-http://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+http://176.113.48.221:8986/55
 #EXTINF:-1 group-title="Досуг",World Fashion Channel
 http://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
 #EXTINF:-1 group-title="Досуг",Foodman club
 http://stitch.teletarget.ru/vintera/joycook/index.m3u8
 #EXTINF:-1 group-title="Досуг",Food network
 http://37.110.246.247:24503/play/a038/index.m3u8
-#EXTINF:-1 group-title="Досуг",Кухня
-http://stream3.cinerama.uz/1236/index.m3u8
+#EXTINF:-1 group-title="Досуг",Еда
+http://88.218.242.237:8001/eda
 #EXTINF:-1 group-title="Досуг",Кухня
 http://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Досуг",Лапки Live
@@ -401,10 +387,8 @@ http://stitch.teletarget.ru/peerstv/hdmedia/index.m3u8
 http://cdn.universmotri.ru/live/hq.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Univer TV
 http://cdn.universmotri.ru/live/lq.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Точка Отрыва
-http://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
 #EXTINF:-1 group-title="Познавательные",МОЯ ПЛАНЕТА
-http://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+http://85.117.61.84/planeta/index.m3u8
 #EXTINF:-1 group-title="Познавательные",МОЯ ПЛАНЕТА
 http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 group-title="Познавательные",RTG
@@ -430,7 +414,7 @@ http://139.28.255.188:8080/ViasatNature/tracks-v1a2/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",Viasat Explore
 http://139.28.255.188:8080/ViasatExplorer/tracks-v1a2/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",Наша Тема
-http://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
+http://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 group-title="Мужские",Охота и рыбалка
 http://139.28.255.188:8080/ohotaribalka/index.m3u8
 #EXTINF:-1 group-title="Мужские",Охота и рыбалка
@@ -452,15 +436,13 @@ http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1 group-title="Музыка",Муз ТВ
 http://139.28.255.188:8080/muztv/index.m3u8
 #EXTINF:-1 group-title="Музыка",RU.TV
-http://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 group-title="Музыка",ТНТ Music
 http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Музыка",Страна ФМ
 http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Музыка",Первый Музыкальный
 http://136.243.42.146/HLS/HD.m3u8
-#EXTINF:-1 group-title="Музыка",BRIDGE
-http://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
 #EXTINF:-1 group-title="Музыка",Vevo '70s & '80s
 http://jmp2.uk/stvp-GBBD1900009UD
 #EXTINF:-1 group-title="Музыка",Vevo '90s & '00s
@@ -528,13 +510,13 @@ http://tinyurl.com/29efsf8d
 #EXTINF:-1 group-title="Кино",Кинопремьера
 http://139.28.255.188:8080/kinoprem/index.m3u8
 #EXTINF:-1 group-title="Кино",Киносвидание
-https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+#
 #EXTINF:-1 group-title="Кино",А2
-http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#
 #EXTINF:-1 group-title="Кино",А2
 http://85.117.61.84/amedia2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Hit
-http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+http://85.117.61.97:8000/play/a015/index.m3u8
 #EXTINF:-1 group-title="Кино",Amedia Premium
 http://139.28.255.188:8080/Amedia/index.m3u8
 #EXTINF:-1 group-title="Кино",.black
@@ -544,13 +526,11 @@ http://176.100.46.245:90/red/index.m3u8
 #EXTINF:-1 group-title="Кино",.Red
 http://85.117.37.43/red/index.m3u8
 #EXTINF:-1 group-title="Кино",Sony Sci-Fi
-http://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#
 #EXTINF:-1 group-title="Кино",Кинохит
 http://139.28.255.252:8080/kinohit/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 http://5.153.182.44:8000/play/a01k/index.m3u8
-#EXTINF:-1 group-title="Кино",Кинохит
-https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
@@ -572,17 +552,17 @@ http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Индийское кино
 http://188.113.190.12/329/mono.m3u8
 #EXTINF:-1 group-title="Кино",Кинокомедия
-http://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8
+http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 group-title="Кино",ViP Comedy HD
-http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+http://5.153.182.44:8000/play/a016/index.m3u8
 #EXTINF:-1 group-title="Кино",ViP Comedy HD
 http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 group-title="Кино",ViP Megahit HD
-http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+http://5.153.182.44:8000/play/a017/index.m3u8
 #EXTINF:-1 group-title="Кино",ViP Megahit HD
 http://85.117.61.97:8000/play/a00t/index.m3u8
 #EXTINF:-1 group-title="Кино",ViP Premiere HD
-http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+http://5.153.182.44:8000/play/a018/index.m3u8
 #EXTINF:-1 group-title="Кино",ViP Premiere HD
 http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 group-title="Кино",Наше новое кино
@@ -592,7 +572,7 @@ http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Мужское кино HD
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино",Родное кино
-http://flussonic.mkpnet.ru/tv-a25657d7773c0f12/video.m3u8
+http://176.113.48.221:8986/33
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 http://139.28.255.188:8080/bestseller/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский бестселлер
@@ -602,7 +582,7 @@ http://185.46.16.239:8000/Russkiy_Illyuzion
 #EXTINF:-1 group-title="Кино",Русский детектив
 http://5.153.182.44:8000/play/a010/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский детектив
-http://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+http://176.113.48.221:8986/45
 #EXTINF:-1 group-title="Кино",Следствие вели...
 #EXTVLCOPT:http-user-agent=Donate BTC
 http://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
@@ -641,13 +621,11 @@ http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Кино",Настоящее страшное ТВ
 http://178.134.1.158:8081/nst/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм
+http://5.153.182.44:8000/play/a019/index.m3u8
+#EXTINF:-1 group-title="Кино",Мосфильм
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм
-https://flussonic.mkpnet.ru/tv-ed6b1999b1a900d4/video.m3u8
-#EXTINF:-1 group-title="Кино",Мосфильм
 http://85.117.61.84/mosfilm/index.m3u8
-#EXTINF:-1 group-title="Кино",Мосфильм
-http://5.153.182.44:8000/play/a019/index.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
 https://serv30.vintera.tv/dai/sovietmovs_dai_scte35/playlist.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
@@ -671,7 +649,7 @@ http://139.28.255.188:8080/tv1000ruskino/index.m3u8
 #EXTINF:-1 group-title="Кино",TV1000 Action
 http://139.28.255.188:8080/tv1000action/index.m3u8
 #EXTINF:-1 group-title="Кино",TV1000 Action
-http://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",TV1000 Action
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино 1 International
@@ -691,7 +669,7 @@ http://194.158.222.36:6109
 #EXTINF:-1 group-title="Спорт",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Спорт",Extreme Sports
-http://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+http://176.113.48.221:8986/27
 #EXTINF:-1 group-title="Спорт",H&C
 http://hnc-free-viewlift.amagi.tv/playlist720_p.m3u8
 #EXTINF:-1 group-title="Спорт",Бокс ТВ
@@ -707,11 +685,9 @@ http://tv.tuva.ru/machtv/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч!
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Страна
-http://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 group-title="Спорт",Матч! Премьер
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-#EXTINF:-1 group-title="Спорт",Матч! Премьер
-http://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 group-title="Спорт",МАТЧ! Арена
 http://139.28.255.188:8080/matcharena/index.m3u8
 #EXTINF:-1 group-title="Спорт",МАТЧ! Боец
@@ -719,7 +695,7 @@ http://139.28.255.188:8080/matchboec/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Планета
 http://194.158.222.36:6089
 #EXTINF:-1 group-title="Спорт",Матч! Игра
-http://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+http://185.37.150.38/test/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Игра
 http://185.46.16.239:8000/Match_Igra
 #EXTINF:-1 group-title="Спорт",Футбол
@@ -751,7 +727,7 @@ http://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 group-title="Спорт",CANAL MOTOR
 http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1 group-title="Детям",СТС Kids
-http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
+http://178.124.153.123:44400/stskids
 #EXTINF:-1 group-title="Детям",Смайлик ТВ
 http://river-3-360.rtbcdn.ru/stream/genetta-326.m9.rutube.ru/_NJaEOuSpCOXr-cccPD9tA/1796987192/2f052691c75d72b3ed7f3c33ea956a41/720p_stream.m3u8
 #EXTINF:-1 group-title="Детям",Смайлик ТВ
@@ -765,34 +741,16 @@ http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 group-title="Детям",Карусель
 http://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 group-title="Детям",TiJi
-http://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
+http://85.117.61.84/tiji/index.m3u8
 #EXTINF:-1 group-title="Детям",Gulli Girl
-https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
+#
 #EXTINF:-1 group-title="Детям",Мультиландия
-http://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+http://176.113.48.221:8986/69
 #EXTINF:-1 group-title="Детям",Уникум
 http://185.46.16.239:8000/Detskiy
 #EXTINF:-1 group-title="Детям",Ani
 http://185.46.16.239:8000/Ani
 #EXTINF:-1 group-title="Детям",СМОТРИМ 100% ДЕТСКОЕ
 http://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
-#EXTINF:-1 group-title="Детям",CTC kids
-https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
-#EXTINF:-1 group-title="Детям",DuckTV
-https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
-#EXTINF:-1 group-title="Детям",Gulli girl
-https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
-#EXTINF:-1 group-title="Детям",Tiji
-https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
-#EXTINF:-1 group-title="Детям",Карусель
-https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
-#EXTINF:-1 group-title="Детям",Мульт
-https://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
-#EXTINF:-1 group-title="Детям",Мультиландия
-https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
-#EXTINF:-1 group-title="Детям",Солнце
-https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
-#EXTINF:-1 group-title="Детям",Супер Герои
-https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
 #EXTINF:-1 group-title="Детям",В гостях у сказки
 http://212.76.4.29/play/a033/index.m3u8
