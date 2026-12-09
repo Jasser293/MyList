@@ -366,17 +366,17 @@ http://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные",Discovery Channel
 http://195.250.89.111:490/play/a02r/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Discovery Channel
-http://tinyurl.com/4w888r28
+#http://tinyurl.com/4w888r28
 #EXTINF:-1 group-title="Развлекательные",TLC HD
 http://37.110.246.247:24503/play/a02y/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",TLC HD
 http://195.250.89.111:490/play/a02w/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",TLC HD
-http://tinyurl.com/3eaza32a
+#http://tinyurl.com/3eaza32a
 #EXTINF:-1 group-title="Познавательные",National Geographic
 http://62.108.37.20:34568/play/1d34/index.m3u8
 #EXTINF:-1 group-title="Познавательные",National Geographic
-http://tinyurl.com/ykksxsbw
+#http://tinyurl.com/ykksxsbw
 #EXTINF:-1 group-title="Познавательные",Nat Geo Wild
 http://62.108.37.20:34568/play/a0b9/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Animal Planet
