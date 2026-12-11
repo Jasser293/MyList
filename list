@@ -335,6 +335,8 @@ http://88.218.242.237:8001/eda
 http://62.108.37.20:34568/play/a0vt/index.m3u8
 #EXTINF:-1 group-title="Досуг",Кухня
 http://62.108.37.20:34568/play/a0t4/index.m3u8
+#EXTINF:-1 group-title="Досуг",Кухня
+http://91.205.196.7:8000/play/a02b
 #EXTINF:-1 group-title="Досуг",Лапки Live
 http://37.110.246.247:24503/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Досуг",Жар птица
