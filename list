@@ -83,6 +83,8 @@ http://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://139.28.255.188:8080/5tv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
+http://31.131.141.195:8000/play/1050/index.m3u8
+#EXTINF:-1 group-title="Федеральные",Пятый канал
 http://5.153.182.44:8000/play/a00g/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://api.dommir.top/ch/5_Kanal_RU/playlist.m3u8
@@ -108,6 +110,8 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
 http://139.28.255.188:8080/tht/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
+http://31.131.141.195:8000/play/2090/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",ТНТ
 http://5.153.182.44:8000/play/a00x/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
 http://tinyurl.com/em5xy689
@@ -126,13 +130,13 @@ http://api.dommir.top/ch/Anekdot_TV/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ
 http://tvoetv.space:8080/tvoetv/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ
-https://tvoetv.space/tvoetv/mpegts
-#EXTINF:-1 group-title="Развлекательные",Gagsnetwork
-http://37.110.246.247:24503/play/Gagsnetwork/index.m3u8
+http://levshanov.tlkf.ru:8987/TVOYO_TV/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ Юмор
 http://tvoetv.space:8080/tvoetv_humor/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Твоё ТВ Юмор
-https://tvoetv.space/tvoetv_humor/mpegts
+http://levshanov.tlkf.ru:8987/TVOYO_TV_HUMOR/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",Gagsnetwork
+http://37.110.246.247:24503/play/Gagsnetwork/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
 http://185.91.177.13/sts/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
@@ -153,6 +157,8 @@ http://5.153.182.44:8000/play/a00q/index.m3u8
 http://tinyurl.com/5n726tjr
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://api.dommir.top/ch/Domashniy_RU_hi/playlist.m3u8
+#EXTINF:-1 group-title="Развлекательные",Домашний
+http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://5.153.182.44:8000/play/a00p/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
