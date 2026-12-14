@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="http://epg.vipl.one/lite.xml.gz"
 #EXTINF:-1 group-title="Федеральные",Первый канал
-http://5.153.182.44:8000/play/a00w/index.m3u8
+http://31.131.141.195:8000/play/1010/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://tinyurl.com/bddd7kj8
 #EXTINF:-1 group-title="Федеральные",Первый канал
@@ -65,7 +65,7 @@ http://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
 http://139.28.255.188:8080/rentv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
-http://5.153.182.44:8000/play/a00m/index.m3u8
+http://31.131.141.195:8000/play/2010/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
 http://api.dommir.top/ch/Ren_TV_HD_RU_hi/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",Рен ТВ
@@ -73,7 +73,7 @@ http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://139.28.255.188:8080/tvcentr/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
-http://5.153.182.44:8000/play/a00l/index.m3u8
+http://31.131.141.195:8000/play/1100/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://api.dommir.top/ch/tvc/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
@@ -84,8 +84,6 @@ http://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 http://139.28.255.188:8080/5tv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://31.131.141.195:8000/play/1050/index.m3u8
-#EXTINF:-1 group-title="Федеральные",Пятый канал
-http://5.153.182.44:8000/play/a00g/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://api.dommir.top/ch/5_Kanal_RU/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",5 Канал International
@@ -100,7 +98,7 @@ http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 group-title="Федеральные",Звезда плюс
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1 group-title="Федеральные",ОТР
-http://185.46.16.239:8000/OTR
+http://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
 #EXTINF:-1 group-title="Федеральные",ОТР
 http://95.47.155.244:8001/play/a009
 #EXTINF:-1 group-title="Новости",Мир 24
@@ -111,8 +109,6 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 http://139.28.255.188:8080/tht/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
 http://31.131.141.195:8000/play/2090/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТНТ
-http://5.153.182.44:8000/play/a00x/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
 http://tinyurl.com/em5xy689
 #EXTINF:-1 group-title="Развлекательные",ТНТ4
@@ -140,9 +136,9 @@ http://37.110.246.247:24503/play/Gagsnetwork/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
 http://185.91.177.13/sts/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
-http://5.153.182.44:8000/play/a00y/index.m3u8
+http://31.131.141.195:8000/play/2030/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС
-http://185.46.16.239:8000/STS
+http://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС (+1)
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",СТС love
@@ -152,7 +148,7 @@ http://212.76.4.29/play/a010/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
 http://139.28.255.188:8080/tv3ru/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
-http://5.153.182.44:8000/play/a00q/index.m3u8
+http://31.131.141.195:8000/play/a002/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
 http://tinyurl.com/5n726tjr
 #EXTINF:-1 group-title="Развлекательные",Домашний
@@ -160,9 +156,7 @@ http://api.dommir.top/ch/Domashniy_RU_hi/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
-http://5.153.182.44:8000/play/a00p/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",Домашний
-http://185.46.16.239:8000/Domashniy
+http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Пятница!
 http://tinyurl.com/bd52kbpp
 #EXTINF:-1 group-title="Развлекательные",Пятница!
@@ -572,13 +566,9 @@ http://62.108.37.20:34568/play/a0om/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 http://139.28.255.252:8080/kinohit/index.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
-http://5.153.182.44:8000/play/a01k/index.m3u8
-#EXTINF:-1 group-title="Кино",Кинохит
 http://212.76.4.29/play/a012/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://185.121.1.163:8083/KinoTV/index.m3u8
-#EXTINF:-1 group-title="Кино",Кино ТВ
-http://5.153.182.44:8000/play/a012/index.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
 http://94.230.250.140/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Кино ТВ
@@ -598,15 +588,9 @@ http://188.113.190.12/329/mono.m3u8
 #EXTINF:-1 group-title="Кино",Кинокомедия
 http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 group-title="Кино",ViP Comedy HD
-http://5.153.182.44:8000/play/a016/index.m3u8
-#EXTINF:-1 group-title="Кино",ViP Comedy HD
 http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 group-title="Кино",ViP Megahit HD
-http://5.153.182.44:8000/play/a017/index.m3u8
-#EXTINF:-1 group-title="Кино",ViP Megahit HD
 http://85.117.61.97:8000/play/a00t/index.m3u8
-#EXTINF:-1 group-title="Кино",ViP Premiere HD
-http://5.153.182.44:8000/play/a018/index.m3u8
 #EXTINF:-1 group-title="Кино",ViP Premiere HD
 http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 group-title="Кино",Наше новое кино
@@ -619,12 +603,8 @@ http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 http://176.113.48.221:8986/33
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 http://139.28.255.188:8080/bestseller/index.m3u8
-#EXTINF:-1 group-title="Кино",Русский бестселлер
-http://5.153.182.44:8000/play/a00z/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский иллюзион
 http://185.46.16.239:8000/Russkiy_Illyuzion
-#EXTINF:-1 group-title="Кино",Русский детектив
-http://5.153.182.44:8000/play/a010/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский детектив
 http://176.113.48.221:8986/45
 #EXTINF:-1 group-title="Кино",Следствие вели...
@@ -653,8 +633,6 @@ http://45.11.139.43:8555/vremya/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
 http://139.28.255.188:8080/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
-http://5.153.182.44:8000/play/a011/index.m3u8
-#EXTINF:-1 group-title="Кино",Русский роман
 http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
 http://85.117.61.84/rusroman/index.m3u8
@@ -664,8 +642,6 @@ http://85.117.61.97:8000/play/a019/index.m3u8
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Кино",Настоящее страшное ТВ
 http://178.134.1.158:8081/nst/index.m3u8
-#EXTINF:-1 group-title="Кино",Мосфильм
-http://5.153.182.44:8000/play/a019/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм
 http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм
@@ -751,13 +727,9 @@ http://185.46.16.239:8000/Match_Igra
 #EXTINF:-1 group-title="Спорт",Футбол
 http://62.108.37.20:34568/play/a0un/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 1
-http://5.153.182.44:8000/play/a01t/index.m3u8
-#EXTINF:-1 group-title="Спорт",Матч! Футбол 1
 http://62.108.37.20:34568/play/a0ov/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 2
 http://62.108.37.20:34568/play/a0ow/index.m3u8
-#EXTINF:-1 group-title="Спорт",Матч! Футбол 3
-http://5.153.182.44:8000/play/a01u/index.m3u8
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 3
 http://185.57.68.33/110/mpegts
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 3
@@ -794,10 +766,6 @@ http://85.117.61.84/tiji/index.m3u8
 http://185.249.173.133:3333/play/a08v
 #EXTINF:-1 group-title="Детям",Мультиландия
 http://176.113.48.221:8986/69
-#EXTINF:-1 group-title="Детям",Уникум
-http://185.46.16.239:8000/Detskiy
-#EXTINF:-1 group-title="Детям",Ani
-http://185.46.16.239:8000/Ani
 #EXTINF:-1 group-title="Детям",СМОТРИМ 100% ДЕТСКОЕ
 http://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 #EXTINF:-1 group-title="Детям",В гостях у сказки
