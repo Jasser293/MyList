@@ -157,6 +157,8 @@ http://api.dommir.top/ch/Domashniy_RU_hi/playlist.m3u8
 http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:-1 group-title="Развлекательные",Домашний
+http://37.110.246.247:48000/play/a017/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Пятница!
 http://tinyurl.com/bd52kbpp
 #EXTINF:-1 group-title="Развлекательные",Пятница!
@@ -266,7 +268,11 @@ http://194.158.222.36:6093
 #EXTINF:-1 group-title="Мужские",Оружие
 http://62.108.37.20:34568/play/a0vp/index.m3u8
 #EXTINF:-1 group-title="Мужские",Оружие
+http://45.67.32.9:8000/play/366.m3u8
+#EXTINF:-1 group-title="Мужские",Оружие
 #http://45.11.139.43:8555/orujie/index.m3u8
+#EXTINF:-1 group-title="Мужские",Ратник
+http://45.67.32.9:8000/play/3667.m3u8
 #EXTINF:-1 group-title="Мужские",Ратник
 http://river-3-370.rtbcdn.ru/stream/genetta-321.m9.rutube.ru/MJGljuC-aQWWxelpi5pMWQ/1797931240/13b0320238d7938a2deffb4065068986/720p_stream.m3u8
 #EXTINF:-1 group-title="Мужские",Победа
