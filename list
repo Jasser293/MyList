@@ -618,9 +618,11 @@ http://176.113.48.221:8986/33
 #EXTINF:-1 group-title="Кино",Русский бестселлер
 http://139.28.255.188:8080/bestseller/index.m3u8
 #EXTINF:-1 group-title="Кино",Русский иллюзион
-#
+#http://31.56.187.86:8060/stream/1090//tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Русский детектив
 http://176.113.48.221:8986/45
+#EXTINF:-1 group-title="Кино",Русский детектив
+http://31.56.187.86:8060/stream/636/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино",Следствие вели...
 #EXTVLCOPT:http-user-agent=Donate BTC
 http://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
