@@ -294,7 +294,9 @@ http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 group-title="Мужские",Мужской
 http://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 group-title="Новости",RT Doc
-http://rt-doc.rttv.com/dvr/rtdru/rtdru720.m3u8
+http://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
+#EXTINF:-1 group-title="Новости",RT Doc
+http://tinyurl.com/4fcf44ay
 #EXTINF:-1 group-title="Новости",RT Doc
 https://streaming.televizor-24-tochka.ru/live/554.m3u8
 #EXTINF:-1 group-title="Новости",Соловьёв LIVE
@@ -352,7 +354,7 @@ http://31.56.187.86:8060/stream/347/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Досуг",Лапки Live
 http://37.110.246.247:24503/play/a05q/index.m3u8
 #EXTINF:-1 group-title="Досуг",Жар птица
-http://river-3-311.rtbcdn.ru/stream/genetta-312.m9.rutube.ru/5clfHjTyChlxzV58IzvlVg/1798447926/c93be53cba8a4ba6ac311b395a00f4d5/720p_stream.m3u8
+http://river-3-311.rtbcdn.ru/stream/genetta-320.m9.rutube.ru/6bQWfuxnY94HjPUeT5lFQQ/1798536383/c93be53cba8a4ba6ac311b395a00f4d5/720p_stream.m3u8
 #EXTINF:-1 group-title="Религия",Спас
 http://139.28.255.188:8080/spas/index.m3u8
 #EXTINF:-1 group-title="Религия",Спас
@@ -677,7 +679,7 @@ https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1 group-title="Кино",Кино и жизнь
 http://tinyurl.com/yjx76zcb
 #EXTINF:-1 group-title="Кино",Кино и жизнь
-http://river-3-316.rtbcdn.ru/stream/genetta-303.m9.rutube.ru/A34qt2-fBrjGr-ZpmhNVQQ/1798190104/09e51eefa939595a4ac67182c6fb3e4e/720p_stream.m3u8
+http://river-3-316.rtbcdn.ru/stream/genetta-412.ntv.rutube.ru/naxHUo2Q--2gD8ZGJcWJkw/1798536459/09e51eefa939595a4ac67182c6fb3e4e/720p_stream.m3u8
 #EXTINF:-1 group-title="Кино",Киножелезо
 http://tinyurl.com/mryyamet
 #EXTINF:-1 group-title="Кино",TV1000
