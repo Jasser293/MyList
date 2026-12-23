@@ -286,6 +286,10 @@ http://api.dommir.top/ch/Sarafan_RU/playlist.m3u8
 #EXTINF:-1 group-title="Мужские",АВТО 24
 http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 group-title="Мужские",Авто плюс
+http://178.217.49.14:6001/play/120/index.m3u8
+#EXTINF:-1 group-title="Мужские",Авто плюс
+http://176.113.48.221:8986/133
+#EXTINF:-1 group-title="Мужские",Авто плюс
 http://87.246.54.108/AvtoPlus/index.m3u8
 #EXTINF:-1 group-title="Мужские",Драйв
 http://195.250.89.111:490/play/a035/index.m3u8
