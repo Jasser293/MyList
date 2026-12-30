@@ -294,7 +294,7 @@ http://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 group-title="Новости",RT Doc
 http://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 #EXTINF:-1 group-title="Новости",RT Doc
-https://streaming.televizor-24-tochka.ru/live/554.m3u8
+#http://streaming.televizor-24-tochka.ru/live/554.m3u8
 #EXTINF:-1 group-title="Новости",Соловьёв LIVE
 http://stream.smotrim.ru/hls/solovievlive/playlist_4.m3u8
 #EXTINF:-1 group-title="Новости",Соловьёв LIVE
@@ -373,6 +373,8 @@ http://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 http://195.250.89.111:490/play/a02r/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Discovery Channel
 http://tinyurl.com/4w888r28
+#EXTINF:-1 group-title="Познавательные",Investigation Discovery
+http://tinyurl.com/58yj2y7z
 #EXTINF:-1 group-title="Развлекательные",TLC HD
 http://37.110.246.247:24503/play/a02y/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",TLC HD
@@ -383,8 +385,14 @@ http://tinyurl.com/3eaza32a
 http://tinyurl.com/ykksxsbw
 #EXTINF:-1 group-title="Познавательные",Nat Geo Wild
 http://62.108.37.20:34568/play/a0b9/index.m3u8
+#EXTINF:-1 group-title="Познавательные",Nat Geo Wild
+http://tinyurl.com/4frsafae
+#EXTINF:-1 group-title="Познавательные",Travel Channel
+http://tinyurl.com/ywyrf6wr
 #EXTINF:-1 group-title="Познавательные",Animal Planet
 http://195.250.89.111:490/play/a03a/index.m3u8
+#EXTINF:-1 group-title="Познавательные",Animal Planet
+http://tinyurl.com/ycyuuvck
 #EXTINF:-1 group-title="Познавательные",ТВ Экстра
 http://stitch.teletarget.ru/peerstv/tvextra/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Полёт ТВ
