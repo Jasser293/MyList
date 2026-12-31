@@ -1,4 +1,3 @@
-
 #EXTM3U url-tvg="http://epg.vipl.one/lite.xml.gz"
 #EXTINF:-1 group-title="Федеральные",Первый канал
 http://tinyurl.com/bddd7kj8
@@ -74,8 +73,6 @@ http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://139.28.255.188:8080/tvcentr/index.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
-http://31.131.141.195:8000/play/1100/index.m3u8
-#EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://api.dommir.top/ch/tvc/playlist.m3u8
 #EXTINF:-1 group-title="Федеральные",ТВ Центр
 http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
@@ -84,9 +81,9 @@ http://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
 http://139.28.255.188:8080/5tv/index.m3u8
 #EXTINF:-1 group-title="Федеральные",Пятый канал
-http://31.131.141.195:8000/play/1050/index.m3u8
-#EXTINF:-1 group-title="Федеральные",Пятый канал
 http://api.dommir.top/ch/5_Kanal_RU/playlist.m3u8
+#EXTINF:-1 group-title="Федеральные",Пятый канал
+http://31.131.141.195:8000/play/1050/index.m3u8
 #EXTINF:-1 group-title="Федеральные",5 Канал International
 http://178.124.153.123:44400/5kanal
 #EXTINF:-1 group-title="Федеральные",5 Канал International
@@ -109,9 +106,9 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
 http://139.28.255.188:8080/tht/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ
-http://31.131.141.195:8000/play/2090/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТНТ
 http://tinyurl.com/em5xy689
+#EXTINF:-1 group-title="Развлекательные",ТНТ
+http://31.131.141.195:8000/play/2090/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ4
 http://139.28.255.188:8080/tnt4/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТНТ4
@@ -149,17 +146,17 @@ http://212.76.4.29/play/a010/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
 http://139.28.255.188:8080/tv3ru/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",ТВ3
-http://31.131.141.195:8000/play/a002/index.m3u8
-#EXTINF:-1 group-title="Развлекательные",ТВ3
 http://tinyurl.com/5n726tjr
+#EXTINF:-1 group-title="Развлекательные",ТВ3
+http://31.131.141.195:8000/play/a002/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://api.dommir.top/ch/Domashniy_RU_hi/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",Домашний
-http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 #EXTINF:-1 group-title="Развлекательные",Домашний
 http://37.110.246.247:48000/play/a017/index.m3u8
+#EXTINF:-1 group-title="Развлекательные",Домашний
+http://31.131.141.195:8000/play/a001/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Пятница!
 http://tinyurl.com/bd52kbpp
 #EXTINF:-1 group-title="Развлекательные",Пятница!
